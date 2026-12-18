@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+USERDATA/
+models/*.onnx
+models/*.int8.onnx
+models/v2_*.txt
+models/config.json
+models/.download-status.json
+models/*.part
+Dic-win-x64.zip
+*.tmp
